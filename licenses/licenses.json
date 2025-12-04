@@ -22,5 +22,11 @@
         "year": "[yyyy]",
         "name": "[name of copyright owner]",
         "description": null
+    },
+    "UNLICENSE": {
+        "path": "UNLICENSE",
+        "year": null,
+        "name": null,
+        "description": null
     }
 }
