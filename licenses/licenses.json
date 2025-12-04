@@ -1,0 +1,26 @@
+{
+    "AGPL-3.0": {
+        "path": "AGPL-3.0",
+        "year": "<year>",
+        "name": "<name of author>",
+        "description": "<one line to give the program's name and a brief idea of what it does.>"
+    },
+    "GPL": {
+        "path": "GPL",
+        "year": "<year>",
+        "name": "<name of author>",
+        "description": "<one line to give the program's name and a brief idea of what it does.>"
+    },
+    "MIT": {
+        "path": "MIT",
+        "year": "[year]",
+        "name": "[fullname]",
+        "description": null
+    },
+    "APACHE": {
+        "path": "APACHE",
+        "year": "[yyyy]",
+        "name": "[name of copyright owner]",
+        "description": null
+    }
+}
